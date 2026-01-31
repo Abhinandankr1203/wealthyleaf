@@ -1,0 +1,2 @@
+/api/* https://wealthyleaf-api.netlify.app/.netlify/functions/:splat 200
+/* /index.html 200

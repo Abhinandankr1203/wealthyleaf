@@ -1,0 +1,22 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="#1a1a1a" stroke="#00d4aa" stroke-width="2"/>
+  
+  <!-- Chart Bars -->
+  <rect x="70" y="120" width="12" height="40" fill="#00d4aa" rx="2"/>
+  <rect x="85" y="100" width="12" height="60" fill="#00d4aa" rx="2"/>
+  <rect x="100" y="80" width="12" height="80" fill="#00d4aa" rx="2"/>
+  <rect x="115" y="60" width="12" height="100" fill="#51cf66" rx="2"/>
+  
+  <!-- Leaf Design -->
+  <path d="M60 80 Q50 60 70 50 Q90 40 100 60 Q90 80 70 85 Q50 90 60 80 Z" fill="#51cf66" opacity="0.8"/>
+  <path d="M65 75 Q75 65 85 70 Q95 75 90 85 Q80 90 70 85 Q60 80 65 75 Z" fill="#a3e635" opacity="0.6"/>
+  
+  <!-- Text -->
+  <text x="100" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#666">
+    WEALTHY
+  </text>
+  <text x="140" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#a3e635">
+    LEAF
+  </text>
+</svg>
